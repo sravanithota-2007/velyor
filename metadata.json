@@ -1,0 +1,6 @@
+{
+  "name": "Veylor",
+  "description": "100% Natural Farming Companion for Telangana and Andhra Pradesh farmers with bilingual Telugu and English AI crop care, weather advisories, organic mandi rates, and farm tools.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

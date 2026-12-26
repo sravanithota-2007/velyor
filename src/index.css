@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-veylor-emerald: #0F3D2E;
+  --color-veylor-emerald-soft: #165440;
+  --color-veylor-teal: #115E59;
+  --color-veylor-lime: #84CC16;
+  --color-veylor-amber: #EA580C;
+  --color-veylor-charcoal: #1C1917;
+  --color-veylor-cream: #FAF9F5;
+  --color-veylor-sand: #F3F1E8;
+  --color-veylor-line: #E4DFD3;
+  --color-veylor-muted: #57534E;
+  --font-display: "Bricolage Grotesque", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "DM Sans", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --emerald: #0F3D2E;
+  --teal: #115E59;
+  --lime: #84CC16;
+  --amber: #EA580C;
+  --charcoal: #1C1917;
+  --cream: #FAF9F5;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--cream);
+  color: var(--charcoal);
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.lang-te {
+  font-family: var(--font-telugu);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@keyframes voice-bar {
+  0%, 100% { transform: scaleY(0.28); }
+  50% { transform: scaleY(1); }
+}
+
+.animate-voice-bar {
+  animation: voice-bar 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-voice-bar {
+    animation: none;
+    transform: scaleY(0.6);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}
